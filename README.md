@@ -5,16 +5,12 @@
 This project demonstrates how to automatically deploy a simple HTML website using a CI/CD pipeline with Jenkins.
 Whenever changes are pushed to GitHub, Jenkins automatically builds and deploys the website to an AWS EC2 server.
 
----
-
 ## 🎯 Objectives
 
 * Automate website deployment
 * Reduce manual effort
 * Implement CI/CD using Jenkins
 * Integrate GitHub with Jenkins using Webhook
-
----
 
 ## 🛠️ Technologies Used
 
@@ -25,8 +21,6 @@ Whenever changes are pushed to GitHub, Jenkins automatically builds and deploys 
 * Apache Web Server
 * Git
 
----
-
 ## ⚙️ Workflow (How it works)
 
 1. Developer pushes code to GitHub
@@ -35,13 +29,11 @@ Whenever changes are pushed to GitHub, Jenkins automatically builds and deploys 
 4. Jenkins executes build commands
 5. Website is deployed to EC2 server
 
----
-
 ## 🔧 Jenkins Configuration
 
 ### Job Type:
 
-Freestyle Project
+* Freestyle Project
 
 ### Source Code Management:
 
@@ -58,8 +50,6 @@ sudo rm -rf /var/www/html/*
 sudo cp -r * /var/www/html/
 ```
 
----
-
 ## 🌐 Deployment
 
 * Server: AWS EC2
@@ -70,22 +60,16 @@ sudo cp -r * /var/www/html/
 /var/www/html
 ```
 
----
-
 ## 🔄 CI/CD Process
 
 * Trigger: GitHub push event
 * Tool: Jenkins
 * Deployment: Automatic
 
----
-
 ## 📸 Output
 
 * Website successfully hosted on EC2
 * Changes reflect automatically after each push
-
----
 
 ## ✅ Advantages
 
@@ -94,18 +78,12 @@ sudo cp -r * /var/www/html/
 * Reduces human errors
 * Real-time updates
 
----
-
 ## 📚 Learning Outcome
 
 * Learned CI/CD pipeline using Jenkins
 * Understood webhook integration
 * Gained hands-on experience with AWS deployment
 
----
-
 ## ⭐ Conclusion
 
 This project successfully demonstrates CI/CD automation using Jenkins, enabling fast and reliable deployment of web applications.
-
----
